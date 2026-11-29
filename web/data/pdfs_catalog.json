@@ -1,5 +1,30 @@
 [
   {
+    "id": "5b9c8c3589f4133c",
+    "title": "Market Conduct Regulations En 2026",
+    "filename": "Market_Conduct_Regulations_En_2026.pdf",
+    "jurisdiction": "Saudi Arabia - CMA",
+    "site_code": "CMA",
+    "source_kind": "ministry",
+    "law_type": "regulation",
+    "year": 2026,
+    "years": [
+      2026
+    ],
+    "language": "und",
+    "status": "downloaded",
+    "host": "cma.org.sa",
+    "filename_tags": [],
+    "source_page": "https://cma.org.sa/en/RulesRegulations/Regulations/Pages/default.aspx",
+    "url": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
+    "open_url": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
+    "download_url": null,
+    "bytes": 340466,
+    "sha256": "5b9c8c3589f4133c",
+    "downloaded_at": "2026-11-29T13:18:12.979348+00:00",
+    "local_path": "data/pdfs/Saudi_Arabia_CMA/ministry/Market_Conduct_Regulations_En_2026.pdf"
+  },
+  {
     "id": "73ffb7ce46de84b4",
     "title": "الرابط",
     "filename": "the_Regulatory_Provisions_for_the_Parallel_Market_ar.pdf",

@@ -188812,6 +188812,19 @@
       "http_status": 200,
       "content_type": "application/pdf",
       "downloaded_at": "2026-11-25T14:12:04.880889+00:00"
+    },
+    {
+      "url": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "source_kind": "ministry",
+      "source_page": "https://cma.org.sa/en/RulesRegulations/Regulations/Pages/default.aspx",
+      "title": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
+      "path": "data/pdfs/Saudi_Arabia_CMA/ministry/Market_Conduct_Regulations_En_2026.pdf",
+      "bytes": 340466,
+      "sha256": "5b9c8c3589f4133c",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "downloaded_at": "2026-11-29T13:18:12.979348+00:00"
     }
   ],
   "discovered": [
