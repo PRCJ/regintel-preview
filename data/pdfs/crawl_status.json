@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T13:52:45.003037+00:00",
+  "updated_at": "2026-11-29T23:18:21.938366+00:00",
   "phase": "idle",
-  "message": "relabeled 0 ministry PDFs by host",
-  "run_id": "46266081525",
-  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/46266081525",
+  "message": "merged 9 ministry PDFs from parallel crawl",
+  "run_id": "46318819598",
+  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/46318819598",
   "totals": {
-    "pdfs": 2181,
+    "pdfs": 2190,
     "errors": 22131,
     "source_reports": 53,
     "jurisdictions": 14
@@ -29,7 +29,7 @@
     },
     {
       "jurisdiction": "Saudi Arabia - ZATCA",
-      "count": 124
+      "count": 132
     },
     {
       "jurisdiction": "Saudi Arabia - NCA",
@@ -37,7 +37,7 @@
     },
     {
       "jurisdiction": "Saudi Arabia - CMA",
-      "count": 77
+      "count": 78
     },
     {
       "jurisdiction": "Saudi Arabia - SASO",
@@ -71,11 +71,74 @@
   "by_source_kind": [
     {
       "source_kind": "ministry",
-      "count": 2181
+      "count": 2190
     }
   ],
   "current_source": null,
   "recent_pdfs": [
+    {
+      "title": "الدليل الإرشادي الخاص بتعديل نسبة ضريبة القيمة المضافة الأساسية إلى 15%​",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/HelpCenter/guidelines/Documents/VAT15.pdf",
+      "downloaded_at": "2026-11-29T22:48:40.753340+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "تعديلات التعرفة الجمركية: 1 يونيو 2025م​​",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/NewAddedItems.pdf",
+      "downloaded_at": "2026-11-29T22:48:37.300386+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "البنود المحذوفة​",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Canceled_Items.pdf",
+      "downloaded_at": "2026-11-29T22:48:36.870563+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "البنود المستحدثة",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Added_Items.pdf",
+      "downloaded_at": "2026-11-29T22:48:36.371486+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "​الاتفاقية الدولية للنظام المنسق اضغط هنا​​​",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Agreements/Documents/International%20Convention%20on%20the%20Harmonized%20System.pdf",
+      "downloaded_at": "2026-11-29T22:48:35.737964+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "البنود المشمولة بالقرار الوزاري رقم (1447-88-5) وتاريخ 5/5/1447هـ بشأن الموافقة على (استحداث/حذف/تعديل وصف) البنود الجمر",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Included_Items_IntegratedTariffs.pdf",
+      "downloaded_at": "2026-11-29T22:48:34.997345+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/%D9%86%D8%B8%D8%A7%D9%85%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/%D9%86%D8%B8%D8%A7%D9%85%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9%20(2).pdf",
+      "downloaded_at": "2026-11-29T22:48:32.958463+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "اللائحة التنفيذية لنظام ضريبة القيمة المضافة​",
+      "jurisdiction": "Saudi Arabia - ZATCA",
+      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law.pdf",
+      "downloaded_at": "2026-11-29T22:48:31.854110+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "لائحة سلوكيات السوق",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.org.sa/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_AR_2026.pdf",
+      "downloaded_at": "2026-11-29T22:43:30.355044+00:00",
+      "source_kind": "ministry"
+    },
     {
       "title": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
       "jurisdiction": "Saudi Arabia - CMA",
@@ -116,69 +179,6 @@
       "jurisdiction": "Saudi Arabia - SDAIA",
       "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/b0527e37-49f9-4437-a375-210186b616eb/%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9+%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%AE%D8%AF%D9%85%D8%A9+%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%A7%D9%86+%D8%A7%D9%84%D8%B1%D8%A3%D9%8A+%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-b0527e37-49f9-4437-a375-210186b616eb-q87ROBy",
       "downloaded_at": "2026-11-25T00:43:00.968810+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "تحميل الدليل",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/a2d99662-e9a5-4693-a406-9ca92ea23741/%D8%AF%D9%84%D9%8A%D9%84+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85+%D9%84%D8%AE%D8%AF%D9%85%D8%A9+%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%A7%D9%86+%D8%A7%D9%84%D8%B1%D8%A3%D9%8A+%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-a2d99662-e9a5-4693-a406-9ca92ea23741-q87ROBy",
-      "downloaded_at": "2026-11-25T00:42:59.366029+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "سياسة حرية المعلومات",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://sdaia.gov.sa/ar/SDAIA/about/Documents/%d8%ad%d8%b1%d9%8a%d8%a9%20%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa.pdf",
-      "downloaded_at": "2026-11-08T20:47:53.916499+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "الرابط",
-      "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/Corporate_Governance_and_Investor_Protection_ar.pdf",
-      "downloaded_at": "2026-10-29T15:14:20.507653+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "Download File",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/f4b1726c-79be-41a3-a4b7-af4991004aee/Request+for+Legal+Opinion+Clarification+Service+Level+Agreement.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-f4b1726c-79be-41a3-a4b7-af4991004aee-q5zmWQx",
-      "downloaded_at": "2026-10-22T20:11:07.408176+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "Download File",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/de88f943-5d50-4ac7-888d-585ee58da5cc/Request+For+Legal+Opinion+Clarification+User+Guide.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-de88f943-5d50-4ac7-888d-585ee58da5cc-q5zmWQx",
-      "downloaded_at": "2026-10-22T20:11:05.701525+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "تحميل الدليل",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/b0527e37-49f9-4437-a375-210186b616eb/%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9+%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%AE%D8%AF%D9%85%D8%A9+%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%A7%D9%86+%D8%A7%D9%84%D8%B1%D8%A3%D9%8A+%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-b0527e37-49f9-4437-a375-210186b616eb-q5zmYpU",
-      "downloaded_at": "2026-10-22T20:08:03.062445+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "تحميل الدليل",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/a2d99662-e9a5-4693-a406-9ca92ea23741/%D8%AF%D9%84%D9%8A%D9%84+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85+%D9%84%D8%AE%D8%AF%D9%85%D8%A9+%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%A7%D9%86+%D8%A7%D9%84%D8%B1%D8%A3%D9%8A+%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-a2d99662-e9a5-4693-a406-9ca92ea23741-q5zmYpU",
-      "downloaded_at": "2026-10-22T20:08:01.517435+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "الرابط",
-      "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/Enhancing_Disclosure_within_the_Management_ar.pdf",
-      "downloaded_at": "2026-10-21T13:46:05.638222+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "مشروع تعديل لائحة صناديق الاستثمار ولائحة صناديق الاستثمار العقاري وقائمة المصطلحات المستخدمة في لوائح هيئة السوق المالي",
-      "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/The_Draft_Amendments_to_the_Investment_Funds_ar.pdf",
-      "downloaded_at": "2026-10-18T18:39:18.624810+00:00",
       "source_kind": "ministry"
     }
   ],
