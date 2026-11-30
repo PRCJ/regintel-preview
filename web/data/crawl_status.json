@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T08:32:05.321366+00:00",
+  "updated_at": "2026-11-30T08:32:09.738943+00:00",
   "phase": "idle",
-  "message": "merged 0 ministry PDFs from parallel crawl",
+  "message": "relabeled 0 ministry PDFs by host",
   "run_id": "46376923030",
   "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/46376923030",
   "totals": {
