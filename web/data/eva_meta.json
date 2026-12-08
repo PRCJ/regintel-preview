@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-08T02:24:37.976034+00:00",
-  "count": 2306,
-  "total_indexed": 2306,
+  "updated_at": "2026-12-08T18:54:17.174349+00:00",
+  "count": 2310,
+  "total_indexed": 2310,
   "llm_available": false,
   "translate": {
     "argos": false,
     "deep_translator": true,
     "primary": "deep-translator",
-    "with_en": 1377
+    "with_en": 1381
   },
-  "scored": 2306,
+  "scored": 2310,
   "score_bands": {
-    "high": 1194,
+    "high": 1198,
     "critical": 27,
     "not_relevant": 1033,
     "medium": 43,
