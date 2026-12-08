@@ -188942,6 +188942,58 @@
       "http_status": 200,
       "content_type": "application/pdf",
       "downloaded_at": "2026-11-29T22:48:40.753340+00:00"
+    },
+    {
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/Developing-Improving-Services-SASO.pdf",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "source_kind": "ministry",
+      "source_page": "https://www.saso.gov.sa/ar/eparticipation/Pages/Econsultations.aspx",
+      "title": "النتائج والقرارات",
+      "path": "data/pdfs/Saudi_Arabia_SASO/ministry/Developing-Improving-Services-SASO.pdf",
+      "bytes": 271741,
+      "sha256": "213acfa757103bdb",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "downloaded_at": "2026-12-08T10:57:44.546015+00:00"
+    },
+    {
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/improve-taakad-experience.pdf",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "source_kind": "ministry",
+      "source_page": "https://www.saso.gov.sa/ar/eparticipation/Pages/Econsultations.aspx",
+      "title": "النتائج والقرارات",
+      "path": "data/pdfs/Saudi_Arabia_SASO/ministry/improve-taakad-experience.pdf",
+      "bytes": 160330,
+      "sha256": "cc058aad3c50c632",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "downloaded_at": "2026-12-08T10:57:52.832200+00:00"
+    },
+    {
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/improve-notifications-Taqyees-Platform.pdf",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "source_kind": "ministry",
+      "source_page": "https://www.saso.gov.sa/ar/eparticipation/Pages/Econsultations.aspx",
+      "title": "النتائج والقرارات",
+      "path": "data/pdfs/Saudi_Arabia_SASO/ministry/improve-notifications-Taqyees-Platform.pdf",
+      "bytes": 225748,
+      "sha256": "a06bd4fad0ea8d8c",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "downloaded_at": "2026-12-08T10:57:57.680778+00:00"
+    },
+    {
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/report-innovation-challenge-with-taqyas.pdf",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "source_kind": "ministry",
+      "source_page": "https://www.saso.gov.sa/ar/eparticipation/Pages/JointDevelopmentIdeas.aspx",
+      "title": "النتائج والقرارات",
+      "path": "data/pdfs/Saudi_Arabia_SASO/ministry/report-innovation-challenge-with-taqyas.pdf",
+      "bytes": 1166303,
+      "sha256": "3f0c7b9e02717322",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "downloaded_at": "2026-12-08T10:58:07.957237+00:00"
     }
   ],
   "discovered": [

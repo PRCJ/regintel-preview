@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07T22:23:14.544163+00:00",
+  "updated_at": "2026-12-08T11:26:16.981338+00:00",
   "phase": "idle",
-  "message": "relabeled 0 ministry PDFs by host",
-  "run_id": "47925713877",
-  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/47925713877",
+  "message": "merged 4 ministry PDFs from parallel crawl",
+  "run_id": "48042805201",
+  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/48042805201",
   "totals": {
-    "pdfs": 2190,
+    "pdfs": 2194,
     "errors": 22131,
     "source_reports": 53,
     "jurisdictions": 14
@@ -41,7 +41,7 @@
     },
     {
       "jurisdiction": "Saudi Arabia - SASO",
-      "count": 41
+      "count": 45
     },
     {
       "jurisdiction": "Saudi Arabia - GOSI",
@@ -71,11 +71,39 @@
   "by_source_kind": [
     {
       "source_kind": "ministry",
-      "count": 2190
+      "count": 2194
     }
   ],
   "current_source": null,
   "recent_pdfs": [
+    {
+      "title": "النتائج والقرارات",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/report-innovation-challenge-with-taqyas.pdf",
+      "downloaded_at": "2026-12-08T10:58:07.957237+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "النتائج والقرارات",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/improve-notifications-Taqyees-Platform.pdf",
+      "downloaded_at": "2026-12-08T10:57:57.680778+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "النتائج والقرارات",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/improve-taakad-experience.pdf",
+      "downloaded_at": "2026-12-08T10:57:52.832200+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "النتائج والقرارات",
+      "jurisdiction": "Saudi Arabia - SASO",
+      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/Developing-Improving-Services-SASO.pdf",
+      "downloaded_at": "2026-12-08T10:57:44.546015+00:00",
+      "source_kind": "ministry"
+    },
     {
       "title": "الدليل الإرشادي الخاص بتعديل نسبة ضريبة القيمة المضافة الأساسية إلى 15%​",
       "jurisdiction": "Saudi Arabia - ZATCA",
@@ -151,34 +179,6 @@
       "jurisdiction": "Saudi Arabia - CMA",
       "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/the_Regulatory_Provisions_for_the_Parallel_Market_ar.pdf",
       "downloaded_at": "2026-11-25T14:12:04.880889+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "Download File",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/f4b1726c-79be-41a3-a4b7-af4991004aee/Request+for+Legal+Opinion+Clarification+Service+Level+Agreement.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-f4b1726c-79be-41a3-a4b7-af4991004aee-q87RJVZ",
-      "downloaded_at": "2026-11-25T00:45:52.220444+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "Download File",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/de88f943-5d50-4ac7-888d-585ee58da5cc/Request+For+Legal+Opinion+Clarification+User+Guide.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-de88f943-5d50-4ac7-888d-585ee58da5cc-q87RJVZ",
-      "downloaded_at": "2026-11-25T00:45:50.614925+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "Download File",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/047a4149-ba11-4919-9341-260164125ba5/The+Rules+Governing+the+National+Register+of+Controllers+Within+the+Kingdom-public.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-047a4149-ba11-4919-9341-260164125ba5-q87X2.o",
-      "downloaded_at": "2026-11-25T00:44:16.232179+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "تحميل الدليل",
-      "jurisdiction": "Saudi Arabia - SDAIA",
-      "url": "https://dgp.sdaia.gov.sa/wps/wcm/connect/b0527e37-49f9-4437-a375-210186b616eb/%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9+%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%AE%D8%AF%D9%85%D8%A9+%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%A7%D9%86+%D8%A7%D9%84%D8%B1%D8%A3%D9%8A+%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-b0527e37-49f9-4437-a375-210186b616eb-q87ROBy",
-      "downloaded_at": "2026-11-25T00:43:00.968810+00:00",
       "source_kind": "ministry"
     }
   ],
