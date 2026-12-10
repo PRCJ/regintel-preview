@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T19:31:13.357100+00:00",
+  "generated_at": "2026-12-10T21:29:38.103296+00:00",
   "counts": {
     "primary_sources": 1330,
     "tracking_records": 114,
     "gazette_sources": 67,
     "secondary_sources": 68,
     "detailed_plan_rows": 85,
-    "updates": 862,
-    "laws": 2262
+    "updates": 868,
+    "laws": 2268
   },
-  "last_collector_run": "2026-12-09T19:31:13.785936+00:00",
+  "last_collector_run": "2026-12-10T21:29:38.483447+00:00",
   "last_collector_stats": {
     "sources_attempted": 50,
-    "ok": 42,
-    "fail": 8,
-    "new_updates": 12,
-    "total_updates": 862
+    "ok": 44,
+    "fail": 6,
+    "new_updates": 8,
+    "total_updates": 868
   }
 }
