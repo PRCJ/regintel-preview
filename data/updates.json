@@ -1,5 +1,20 @@
 [
   {
+    "id": "7cecc19c751b57da",
+    "discovered_at": "2026-12-12T21:08:33.476561+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Public Safety Canada",
+    "law_area": "Private",
+    "topical_relevance": "National Security/ Defense/ Crit. Infra.",
+    "title": "Firearms classification regime review and public consultation",
+    "link": "https://www.canada.ca/en/public-safety-canada/consultations/firearms-classification-regime-review-public-consultation.html",
+    "source_url": "https://www.publicsafety.gc.ca/index-en.aspx",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "f920c38aa32ded13",
     "discovered_at": "2026-12-11T22:31:48.738112+00:00",
     "country": "Canada - Federal",
