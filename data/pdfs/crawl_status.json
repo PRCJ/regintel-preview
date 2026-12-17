@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T06:18:54.595898+00:00",
+  "updated_at": "2026-12-17T15:43:32.033278+00:00",
   "phase": "idle",
-  "message": "relabeled 0 ministry PDFs by host",
-  "run_id": "49984925424",
-  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/49984925424",
+  "message": "merged 1 ministry PDFs from parallel crawl",
+  "run_id": "50082414874",
+  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/50082414874",
   "totals": {
-    "pdfs": 2194,
+    "pdfs": 2195,
     "errors": 22131,
     "source_reports": 53,
     "jurisdictions": 14
@@ -37,7 +37,7 @@
     },
     {
       "jurisdiction": "Saudi Arabia - CMA",
-      "count": 78
+      "count": 79
     },
     {
       "jurisdiction": "Saudi Arabia - SASO",
@@ -71,11 +71,18 @@
   "by_source_kind": [
     {
       "source_kind": "ministry",
-      "count": 2194
+      "count": 2195
     }
   ],
   "current_source": null,
   "recent_pdfs": [
+    {
+      "title": "(",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/Real_Estate_Investment_Public_Funds_and_REIT_AR.pdf",
+      "downloaded_at": "2026-12-17T15:09:07.776309+00:00",
+      "source_kind": "ministry"
+    },
     {
       "title": "النتائج والقرارات",
       "jurisdiction": "Saudi Arabia - SASO",
@@ -172,13 +179,6 @@
       "jurisdiction": "Saudi Arabia - CMA",
       "url": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
       "downloaded_at": "2026-11-29T13:18:12.979348+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "الرابط",
-      "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/the_Regulatory_Provisions_for_the_Parallel_Market_ar.pdf",
-      "downloaded_at": "2026-11-25T14:12:04.880889+00:00",
       "source_kind": "ministry"
     }
   ],
