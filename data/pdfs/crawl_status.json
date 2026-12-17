@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T15:43:38.492754+00:00",
+  "updated_at": "2026-12-17T21:09:50.678083+00:00",
   "phase": "idle",
-  "message": "relabeled 0 ministry PDFs by host",
-  "run_id": "50082414874",
-  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/50082414874",
+  "message": "merged 0 ministry PDFs from parallel crawl",
+  "run_id": "50150038957",
+  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/50150038957",
   "totals": {
     "pdfs": 2195,
     "errors": 22131,
