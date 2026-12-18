@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T15:34:53.116155+00:00",
+  "updated_at": "2026-12-18T21:09:39.386290+00:00",
   "phase": "idle",
-  "message": "relabeled 0 ministry PDFs by host",
-  "run_id": "50319862821",
-  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/50319862821",
+  "message": "merged 17 ministry PDFs from parallel crawl",
+  "run_id": "50381619403",
+  "github_run_url": "https://github.com/PRCJ/regintel-preview/actions/runs/50381619403",
   "totals": {
-    "pdfs": 2195,
+    "pdfs": 2212,
     "errors": 22131,
     "source_reports": 53,
     "jurisdictions": 14
@@ -37,7 +37,7 @@
     },
     {
       "jurisdiction": "Saudi Arabia - CMA",
-      "count": 79
+      "count": 96
     },
     {
       "jurisdiction": "Saudi Arabia - SASO",
@@ -71,114 +71,114 @@
   "by_source_kind": [
     {
       "source_kind": "ministry",
-      "count": 2195
+      "count": 2212
     }
   ],
   "current_source": null,
   "recent_pdfs": [
     {
-      "title": "(",
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/tabuk_agricultural_company_en.pdf",
       "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/RulesRegulations/Consulting/Documents/Real_Estate_Investment_Public_Funds_and_REIT_AR.pdf",
-      "downloaded_at": "2026-12-17T15:09:07.776309+00:00",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/tabuk_agricultural_company_en.pdf",
+      "downloaded_at": "2026-12-18T20:39:11.499416+00:00",
       "source_kind": "ministry"
     },
     {
-      "title": "النتائج والقرارات",
-      "jurisdiction": "Saudi Arabia - SASO",
-      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/report-innovation-challenge-with-taqyas.pdf",
-      "downloaded_at": "2026-12-08T10:58:07.957237+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "النتائج والقرارات",
-      "jurisdiction": "Saudi Arabia - SASO",
-      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/improve-notifications-Taqyees-Platform.pdf",
-      "downloaded_at": "2026-12-08T10:57:57.680778+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "النتائج والقرارات",
-      "jurisdiction": "Saudi Arabia - SASO",
-      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/improve-taakad-experience.pdf",
-      "downloaded_at": "2026-12-08T10:57:52.832200+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "النتائج والقرارات",
-      "jurisdiction": "Saudi Arabia - SASO",
-      "url": "http://www.saso.gov.sa/ar/eparticipation/Documents/Developing-Improving-Services-SASO.pdf",
-      "downloaded_at": "2026-12-08T10:57:44.546015+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "الدليل الإرشادي الخاص بتعديل نسبة ضريبة القيمة المضافة الأساسية إلى 15%​",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/HelpCenter/guidelines/Documents/VAT15.pdf",
-      "downloaded_at": "2026-11-29T22:48:40.753340+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "تعديلات التعرفة الجمركية: 1 يونيو 2025م​​",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/NewAddedItems.pdf",
-      "downloaded_at": "2026-11-29T22:48:37.300386+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "البنود المحذوفة​",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Canceled_Items.pdf",
-      "downloaded_at": "2026-11-29T22:48:36.870563+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "البنود المستحدثة",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Added_Items.pdf",
-      "downloaded_at": "2026-11-29T22:48:36.371486+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "​الاتفاقية الدولية للنظام المنسق اضغط هنا​​​",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Agreements/Documents/International%20Convention%20on%20the%20Harmonized%20System.pdf",
-      "downloaded_at": "2026-11-29T22:48:35.737964+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "البنود المشمولة بالقرار الوزاري رقم (1447-88-5) وتاريخ 5/5/1447هـ بشأن الموافقة على (استحداث/حذف/تعديل وصف) البنود الجمر",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Included_Items_IntegratedTariffs.pdf",
-      "downloaded_at": "2026-11-29T22:48:34.997345+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/%D9%86%D8%B8%D8%A7%D9%85%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/%D9%86%D8%B8%D8%A7%D9%85%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9%20(2).pdf",
-      "downloaded_at": "2026-11-29T22:48:32.958463+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "اللائحة التنفيذية لنظام ضريبة القيمة المضافة​",
-      "jurisdiction": "Saudi Arabia - ZATCA",
-      "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Documents/Implmenting%20Regulations%20of%20the%20VAT%20Law.pdf",
-      "downloaded_at": "2026-11-29T22:48:31.854110+00:00",
-      "source_kind": "ministry"
-    },
-    {
-      "title": "لائحة سلوكيات السوق",
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/red_sea_en.pdf",
       "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_AR_2026.pdf",
-      "downloaded_at": "2026-11-29T22:43:30.355044+00:00",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/red_sea_en.pdf",
+      "downloaded_at": "2026-12-18T20:39:08.599539+00:00",
       "source_kind": "ministry"
     },
     {
-      "title": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/tihama_holding_company_en.pdf",
       "jurisdiction": "Saudi Arabia - CMA",
-      "url": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Market_Conduct_Regulations_En_2026.pdf",
-      "downloaded_at": "2026-11-29T13:18:12.979348+00:00",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/tihama_holding_company_en.pdf",
+      "downloaded_at": "2026-12-18T20:39:00.057167+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/raydan_food_company_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/raydan_food_company_en.pdf",
+      "downloaded_at": "2026-12-18T20:38:55.253230+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/KAEC-EN.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/KAEC-EN.pdf",
+      "downloaded_at": "2026-12-18T20:38:45.297816+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/Saudi_Printing_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/Saudi_Printing_en.pdf",
+      "downloaded_at": "2026-12-18T20:38:34.275921+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/Petro_Rabigh_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/Petro_Rabigh_en.pdf",
+      "downloaded_at": "2026-12-18T20:38:27.652257+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/SEERA-EN.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/SEERA-EN.pdf",
+      "downloaded_at": "2026-12-18T20:38:21.921465+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/SEERA_EN.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/SEERA_EN.pdf",
+      "downloaded_at": "2026-12-18T20:38:20.604372+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/CHEMANOL-EN.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/CHEMANOL-EN.pdf",
+      "downloaded_at": "2026-12-18T20:38:17.005732+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/knauf_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/knauf_en.pdf",
+      "downloaded_at": "2026-12-18T20:38:12.971894+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/Tabuk_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/Tabuk_en.pdf",
+      "downloaded_at": "2026-12-18T20:38:11.655320+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/SaudiVitrifiedClayPipesCompany_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/SaudiVitrifiedClayPipesCompany_en.pdf",
+      "downloaded_at": "2026-12-18T20:37:59.867595+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/Saudi_Printing_and_Packaging_en.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/Saudi_Printing_and_Packaging_en.pdf",
+      "downloaded_at": "2026-12-18T20:37:54.966496+00:00",
+      "source_kind": "ministry"
+    },
+    {
+      "title": "https://cma.gov.sa/en/Market/Circulars/Documents/RETAL_EN.pdf",
+      "jurisdiction": "Saudi Arabia - CMA",
+      "url": "https://cma.gov.sa/en/Market/Circulars/Documents/RETAL_EN.pdf",
+      "downloaded_at": "2026-12-18T20:37:48.664079+00:00",
       "source_kind": "ministry"
     }
   ],
