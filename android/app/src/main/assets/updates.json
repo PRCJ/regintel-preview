@@ -1,5 +1,20 @@
 [
   {
+    "id": "d643659aa97bf845",
+    "discovered_at": "2026-12-20T11:16:31.644423+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Department of Justice Canada",
+    "law_area": "Enterprise",
+    "topical_relevance": "Corporate Disputes & Arbitration, Administrative Law & Statutory Interpretation, Anti-Bribery and Anti-Corruption; Anti-Terrorism, Contract Law",
+    "title": "Minister of Justice announces changes to the Canadian Human Rights Commission",
+    "link": "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-announces-changes-to-the-canadian-human-rights-commission.html",
+    "source_url": "https://www.canada.ca/en/news/advanced-news-search/news-results.html?dprtmnt=departmentjustice&start=&end=",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "833d7a8a58b8be13",
     "discovered_at": "2026-12-19T11:07:29.817160+00:00",
     "country": "Canada - Federal",
