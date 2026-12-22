@@ -1,5 +1,20 @@
 [
   {
+    "id": "2f07bf005d444990",
+    "discovered_at": "2026-12-22T13:03:04.187432+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Department of Justice Canada",
+    "law_area": "Enterprise",
+    "topical_relevance": "Corporate Disputes & Arbitration, Administrative Law & Statutory Interpretation, Anti-Bribery and Anti-Corruption; Anti-Terrorism, Contract Law",
+    "title": "Minister of Justice orders new trial in Ontario case following conviction review",
+    "link": "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-orders-new-trial-in-ontario-case-following-conviction-review.html",
+    "source_url": "https://www.canada.ca/en/news/advanced-news-search/news-results.html?dprtmnt=departmentjustice&start=&end=",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "d643659aa97bf845",
     "discovered_at": "2026-12-20T11:16:31.644423+00:00",
     "country": "Canada - Federal",
